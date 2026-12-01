@@ -51,6 +51,13 @@ ordering = "AFTER"
 side = "BOTH"
 
 [[dependencies.hexoverpowered]]
+modId = "kubejs"
+mandatory = false
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.hexoverpowered]]
 modId = "foo" # test for not exist dep
 mandatory = false
 versionRange = "[0,)"
