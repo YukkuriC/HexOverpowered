@@ -51,7 +51,7 @@ ordering = "AFTER"
 side = "BOTH"
 
 [[dependencies.hexoverpowered]]
-modId = "foo" # test for not exist dep
+modId = "kubejs"
 mandatory = false
 versionRange = "[0,)"
 ordering = "AFTER"

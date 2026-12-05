@@ -35,6 +35,7 @@
   },
   "suggests": {
     "hexal": ">=0",
-    "mekanism": ">=0"
+    "mekanism": ">=0",
+    "kubejs": ">=0"
   }
 }
