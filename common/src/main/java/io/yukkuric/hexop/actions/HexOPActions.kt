@@ -21,6 +21,7 @@ class HexOPActions {
             wrap("mind_patterns", "waawweeeeaaeaeaeaeaw", HexDir.SOUTH_WEST, OpMindPatterns)
             wrap("mind_env/schedule", "waawedaqqqqdeaqq", HexDir.SOUTH_WEST, OpScheduleCall)
             wrap("mind_env/running_code", "wqaqwweeeeeqdeaqq", HexDir.SOUTH_WEST, OpScheduledCode)
+            wrap("check_hostility", "qqqqwdeddqde", HexDir.EAST, OpCheckHostility)
             // attacking spells
             wrap("factor_cut", "waawaawawdeddwaaqawdwddwddw", HexDir.WEST, OpFactorCut, true)
         }

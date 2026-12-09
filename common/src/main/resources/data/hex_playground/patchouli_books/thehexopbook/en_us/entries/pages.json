@@ -85,6 +85,14 @@
 			"input": "",
 			"output": "list/null",
 			"text": "book.descrip.hexoverpowered:mind_env/running_code"
+		},
+		{
+			"type": "hexcasting:pattern",
+			"op_id": "hexoverpowered:check_hostility",
+			"anchor": "hexoverpowered:check_hostility",
+			"input": "entity",
+			"output": "num",
+			"text": "book.descrip.hexoverpowered:check_hostility"
 		}
 	]
 }
